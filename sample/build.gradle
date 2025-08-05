@@ -32,7 +32,10 @@ android {
             jniDebuggable true
         }
     }
-
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
     packagingOptions {
         jniLibs {
             useLegacyPackaging true
@@ -44,9 +47,6 @@ android {
     }
 }
 
-kotlin {
-    jvmToolchain(21)
-}
 
 dependencies {
     compileOnly "org.jetbrains:annotations:$versions.intellijAnnotations"
